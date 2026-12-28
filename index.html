@@ -477,7 +477,6 @@
   if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('./sw.js');
 }
-let deferredPrompt = null;  
     window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); deferredPrompt = e; });
     async function installApp() {
         if (deferredPrompt) {
